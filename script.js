@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000/predict";
+const API_URL = "https://mental-health-score-k4yd.onrender.com";
 
 const $ = id => document.getElementById(id);
 const form = $("form"), button = $("submit"), panel = $("panel"), arc = $("arc");
