@@ -1,4 +1,4 @@
-const API_URL = "https://mental-health-score-k4yd.onrender.com";
+const API_URL = "https://mental-health-score-k4yd.onrender.com/predict"; // Change this to your FastAPI endpoint if needed.
 
 const $ = id => document.getElementById(id);
 const form = $("form"), button = $("submit"), panel = $("panel"), arc = $("arc");
